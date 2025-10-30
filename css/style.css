@@ -1,0 +1,118 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ESTILOS GERAIS */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* CABEÇALHO */
+header {
+    background: linear-gradient(90deg, #0052cc, #007bff);
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+    border-bottom: 5px solid #003d99;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 12px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.ativo {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* CONTEÚDO PRINCIPAL */
+main {
+    max-width: 900px;
+    background: white;
+    margin: 30px auto;
+    padding: 30px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.intro h2 {
+    color: #0052cc;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    margin-bottom: 20px;
+}
+
+/* LISTA DE PROJETOS */
+.lista-projetos {
+    list-style: square inside;
+    padding-left: 10px;
+}
+
+.lista-projetos li {
+    margin-bottom: 10px;
+}
+
+/* FORMULÁRIO */
+.form-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-contato input,
+.form-contato textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.form-contato button {
+    background-color: #0052cc;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.form-contato button:hover {
+    background-color: #003d99;
+}
+
+/* RODAPÉ */
+footer {
+    background-color: #003d99;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-top: 5px solid #002266;
+}
