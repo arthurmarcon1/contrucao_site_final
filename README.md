@@ -7,3 +7,4 @@ Trabalho Construção de Sites
 Nesta primeira etapa, o objetivo foi **criar a estrutura base do site pessoal/portfólio**, aplicando os conceitos fundamentais de **HTML semântico** e **Box Model (CSS)**.
 
 
+<img width="1541" height="780" alt="image" src="https://github.com/user-attachments/assets/ff30950e-30ca-4c57-8eb6-6107ce46b089" />
