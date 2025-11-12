@@ -1,118 +1,90 @@
-/* RESET */
-* {
+/* ====== Estilos base ====== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
-/* ESTILOS GERAIS */
-body {
-    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #f5f7fa;
-    color: #333;
-    line-height: 1.6;
-}
-
-/* CABEÇALHO */
+/* ====== Cabeçalho e navegação ====== */
 header {
-    background: linear-gradient(90deg, #0052cc, #007bff);
+    background-color: #0070c0;
     color: white;
     text-align: center;
-    padding: 25px 10px;
-    border-bottom: 5px solid #003d99;
-}
-
-header h1 {
-    margin-bottom: 10px;
+    padding: 20px;
+    border: 3px solid #004d99;
 }
 
 nav ul {
     list-style: none;
+    padding: 0;
+    margin-top: 10px;
 }
 
 nav ul li {
     display: inline-block;
-    margin: 0 12px;
+    margin: 0 15px;
 }
 
 nav ul li a {
     color: white;
     text-decoration: none;
-    font-weight: 600;
-    padding: 6px 12px;
-    border-radius: 6px;
-    transition: 0.3s;
+    font-weight: bold;
 }
 
-nav ul li a:hover,
 nav ul li a.ativo {
-    background-color: rgba(255, 255, 255, 0.2);
+    text-decoration: underline;
 }
 
-/* CONTEÚDO PRINCIPAL */
+/* ====== Conteúdo ====== */
 main {
-    max-width: 900px;
-    background: white;
-    margin: 30px auto;
-    padding: 30px;
+    padding: 20px;
+}
+
+/* ====== Imagens ====== */
+.foto-principal, .img-servico {
+    display: block;
+    margin: 20px auto;
     border: 2px solid #ccc;
     border-radius: 10px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 5px;
 }
 
-.intro h2 {
-    color: #0052cc;
-    margin-bottom: 15px;
-}
-
-.intro p {
+/* ====== Listas ====== */
+.lista-atuacao, .lista-diferenciais, .lista-contato {
+    margin-top: 15px;
     margin-bottom: 20px;
+    padding-left: 20px;
 }
 
-/* LISTA DE PROJETOS */
-.lista-projetos {
-    list-style: square inside;
-    padding-left: 10px;
+.lista-contato li {
+    margin-bottom: 8px;
 }
 
-.lista-projetos li {
-    margin-bottom: 10px;
+/* ====== Tabela ====== */
+.tabela-servicos {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
 }
 
-/* FORMULÁRIO */
-.form-contato {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
-
-.form-contato input,
-.form-contato textarea {
+.tabela-servicos th, .tabela-servicos td {
+    border: 1px solid #999;
     padding: 10px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
+    text-align: left;
 }
 
-.form-contato button {
-    background-color: #0052cc;
+.tabela-servicos th {
+    background-color: #0070c0;
     color: white;
-    border: none;
-    padding: 10px 15px;
-    border-radius: 6px;
-    cursor: pointer;
-    font-weight: bold;
-    transition: 0.3s;
 }
 
-.form-contato button:hover {
-    background-color: #003d99;
-}
-
-/* RODAPÉ */
+/* ====== Rodapé ====== */
 footer {
-    background-color: #003d99;
+    background-color: #004d99;
     color: white;
     text-align: center;
-    padding: 15px;
-    border-top: 5px solid #002266;
+    padding: 10px;
+    border: 3px solid #003366;
 }
