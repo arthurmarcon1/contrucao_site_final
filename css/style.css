@@ -1,90 +1,181 @@
-/* ====== Estilos base ====== */
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: #f4f6f9;
-    color: #333;
+/* ============================= */
+/*         ESTILO GLOBAL         */
+/* ============================= */
+
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
 }
 
-/* ====== Cabeçalho e navegação ====== */
+body {
+    background: #eef3f8;
+    color: #333;
+    min-height: 100vh;
+
+    /* Flexbox principal */
+    display: flex;
+    flex-direction: column;
+}
+
+/* ============================= */
+/*            CABEÇALHO          */
+/* ============================= */
+
 header {
-    background-color: #0070c0;
+    background: linear-gradient(90deg, #0070c0, #005a9e);
+    padding: 25px 20px;
     color: white;
     text-align: center;
-    padding: 20px;
-    border: 3px solid #004d99;
+
+    border-bottom: 5px solid #003d77;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
 }
 
+header h1 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+header p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* NAV */
 nav ul {
     list-style: none;
-    padding: 0;
-    margin-top: 10px;
-}
-
-nav ul li {
-    display: inline-block;
-    margin: 0 15px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
 }
 
 nav ul li a {
-    color: white;
     text-decoration: none;
-    font-weight: bold;
+    font-weight: 600;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: .3s;
+}
+
+nav ul li a:hover {
+    background: rgba(255, 255, 255, 0.25);
 }
 
 nav ul li a.ativo {
-    text-decoration: underline;
+    background: rgba(255, 255, 255, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.45);
 }
 
-/* ====== Conteúdo ====== */
+/* ============================= */
+/*              MAIN             */
+/* ============================= */
+
 main {
-    padding: 20px;
-}
-
-/* ====== Imagens ====== */
-.foto-principal, .img-servico {
-    display: block;
+    flex: 1;
+    padding: 30px;
+    max-width: 950px;
     margin: 20px auto;
-    border: 2px solid #ccc;
-    border-radius: 10px;
-    padding: 5px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
 }
 
-/* ====== Listas ====== */
-.lista-atuacao, .lista-diferenciais, .lista-contato {
-    margin-top: 15px;
-    margin-bottom: 20px;
+/* Caixas de conteúdo */
+section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #d4dce3;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+section h2,
+section h3 {
+    color: #005a9e;
+    font-weight: 700;
+}
+
+/* Imagens */
+.foto-principal,
+.img-servico {
+    width: 100%;
+    max-width: 320px;
+    border-radius: 12px;
+    border: 2px solid #ccc;
+    padding: 5px;
+    align-self: center;
+}
+
+/* Listas */
+.lista-atuacao,
+.lista-diferenciais,
+.lista-contato {
     padding-left: 20px;
 }
 
+.lista-atuacao li,
+.lista-diferenciais li,
 .lista-contato li {
     margin-bottom: 8px;
 }
 
-/* ====== Tabela ====== */
-.tabela-servicos {
+/* ============================= */
+/*             TABELAS           */
+/* ============================= */
+
+table {
     width: 100%;
     border-collapse: collapse;
-    margin-top: 20px;
+    margin-top: 10px;
 }
 
-.tabela-servicos th, .tabela-servicos td {
-    border: 1px solid #999;
-    padding: 10px;
-    text-align: left;
+th, td {
+    padding: 12px;
+    border: 1px solid #cbd6e2;
 }
 
-.tabela-servicos th {
-    background-color: #0070c0;
+th {
+    background: #0070c0;
     color: white;
+    font-weight: 600;
 }
 
-/* ====== Rodapé ====== */
+td {
+    background: #fdfdfd;
+}
+
+tr:nth-child(even) td {
+    background: #f5f9fc;
+}
+
+/* ============================= */
+/*             FOOTER            */
+/* ============================= */
+
 footer {
-    background-color: #004d99;
+    background: #003d77;
     color: white;
     text-align: center;
-    padding: 10px;
-    border: 3px solid #003366;
+    padding: 15px;
+    border-top: 5px solid #002d5c;
+    font-weight: 500;
+
+    box-shadow: 0 -3px 8px rgba(0,0,0,0.22);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
